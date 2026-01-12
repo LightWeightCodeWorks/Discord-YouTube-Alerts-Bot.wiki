@@ -9,6 +9,8 @@ First, you add the Channel ID of the Discord Server channel ID.
 # How do I find a YouTube Channel ID?
 Search for a channel on YouTube, then go to their channel page. Click on their about page or the "More about this channel" tagline. From there, you will see a button on the bottom of their about page called "Share Channel". Click on that, and on the following dropdown, select "Copy Channel ID". You will then have to paste that ID to the /addchannel command so that you can start tracking that user's videos.
 
+<img width="728" height="499" alt="Screenshot 2026-01-12 154243" src="https://github.com/user-attachments/assets/ea35fa7b-31f0-4254-afe6-3d96f38fa4c0" />
+
 # Can we import this repository directly to use with a hosting server?
 Yes, you can may import this repository straight into a server with the link, but you will have to make sure that you have created an .env (Environment Variables file) with all of the key details before you start the code with your server. Please make sure your imports do not write any type of activity we find unusual and that are not authorized by our contributors.
 
