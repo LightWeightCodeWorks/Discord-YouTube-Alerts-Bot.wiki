@@ -1,4 +1,4 @@
-## This is the current FAQ page. More questions and answers will be added when something significant pops up.
+**This is the current FAQ page. More questions and answers will be added when something significant pops up.**
 
 # Do I need to set up a Discord bot to use this code?
 Yes, you need to create a Discord bot by creating an application on the Discord Developer Portal. The code requires the Application ID (to register commands), and a Discord Bot Token. You can read how to create an app here: https://discord.com/developers/docs/quick-start/getting-started
