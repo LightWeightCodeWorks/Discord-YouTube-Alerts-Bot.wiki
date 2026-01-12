@@ -12,7 +12,7 @@ Search for a channel on YouTube, then go to their channel page. Click on their a
 <img width="728" height="499" alt="Screenshot 2026-01-12 154243" src="https://github.com/user-attachments/assets/ea35fa7b-31f0-4254-afe6-3d96f38fa4c0" />
 
 # Can we import this repository directly to use with a hosting server?
-Yes, you can may import this repository straight into a server with the link, but you will have to make sure that you have created an .env (Environment Variables file) with all of the key details before you start the code with your server. Please make sure your imports do not write any type of activity we find unusual and that are not authorized by our contributors.
+Yes, you can may import this repository straight into a server with the link, but you will have to make sure that you have created an .env (Environment Variables file) with all of the key details before you start the code with your hosting server. Please make sure your imports do not write any type of activity we find unusual and that are not authorized by our contributors.
 
 # Can you use RSS Feeds besides the API alone?
 We will put that into consideration in future versions. We also understand the low costs, benefits and usages of RSS feeds compared to APIs. For now, since we've just started this project up, we are working with the API to optimize and experiment quota limits that are given - before we ultimately decide on transitioning to RSS Feeds in future versions.
