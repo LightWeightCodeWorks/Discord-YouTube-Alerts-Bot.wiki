@@ -5,7 +5,7 @@ Yes, you need to create a Discord bot by creating an application on the Discord 
 
 # How does the bot work upon installation?
 First, we've simplified the process with Slash Commands, making it very easy to control these alerts. 
-- You will add the Channel ID of the Discord Server channel ID that will post updates. (/setchannelalerts) (The bot needs to have permission to view and write messages to the corresponding channel.) 
+- You will add the Channel ID of the Discord Server channel ID that will post updates. (/setalertchannel) (The bot needs to have permission to view and write messages to the corresponding channel.) 
 - Once after, you will provide the YouTube channel link that you'd like to track. (/addchannel) 
 - Finally, wait for an upload to appear from that channel! It will be relayed as an alert on your Discord server channel! You can manage channels by entering /listchannels and remove channels with /removechannel.
 
