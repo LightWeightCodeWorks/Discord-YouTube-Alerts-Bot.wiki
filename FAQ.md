@@ -21,7 +21,7 @@ Yes, you may import this repository straight into a server with the GitHub link,
 Please let us know about your interests to Andrew Drive and what you can do to improve our code. Otherwise, if available and permitted to you, you may leave comments with your feedback, bugs, or errors you may be catching with the code.
 
 # Do you have upcoming versions available to the latest version already up?
-We may have updates available and open for testing. You can check those updates by opening the "testing" branch. The code will be opened for download, contributions, and for use - although we will be testing our new code well ahead before it's good for a production release. 
+We may have updates available and open for testing. You can check those updates by opening the "testing" branch. The code will be opened for download, contributions, and for use - although we will be testing our new code well ahead of time, before it's good for a production release. 
 
 # Can you use RSS Feeds besides the API alone?
 We will put that into consideration in future versions. We also understand the low costs, benefits and usages of RSS feeds compared to APIs. We are sticking with using APIs at this time. According to our recent updates, we've optimized the API usage by 90% compared to using the /search endpoint which maxes out credits daily - and also ensuring that a handful of channels the code receives ensures it gets every announcement pushed. By using the /activities endpoint, we have managed to scale down such usage. If we see any changes that exceeds limits, conversations about RSS feeds may be considered for future versions.
